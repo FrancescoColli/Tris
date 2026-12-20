@@ -24,4 +24,5 @@ Il progetto è stato sviluppato durante il mio percorso di apprendimento di Reac
 
 https://tris-sand.vercel.app/
 
-> Nota: il progetto è attualmente ottimizzato per la visualizzazione da desktop.
+Il progetto è ottimizzato anche per la visualizzazione da telefono. La configurazione
+`vercel.json` usa `npm run build` e pubblica la cartella `dist`.

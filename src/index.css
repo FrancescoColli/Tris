@@ -26,7 +26,10 @@ body {
     url('/bg-pattern-dark.png');
   background-repeat: repeat;
   background-size: 100% 100%, 30% 30%, 100% 100%;
-  min-height: 110rem;
+  min-width: 18rem;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
 }
 
 header {
@@ -48,6 +51,7 @@ h1 {
 }
 
 #game-container {
+  width: calc(100% - 2rem);
   max-width: 45rem;
   margin: 3rem auto;
   padding: 2rem;
@@ -188,6 +192,127 @@ ol {
   cursor: pointer;
   font-family: 'Caprasimo', cursive;
   padding: 1rem;
+}
+
+@media (max-width: 600px) {
+  header img {
+    width: 5rem;
+    margin: 1.25rem auto 0.25rem;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+    margin-bottom: 1rem;
+  }
+
+  #game-container {
+    width: calc(100% - 1.5rem);
+    margin: 1rem auto;
+    padding: 0.75rem;
+  }
+
+  #players {
+    gap: 0.5rem;
+    margin: 0.25rem 0;
+  }
+
+  #players li {
+    width: 50%;
+    min-width: 0;
+    justify-content: space-between;
+  }
+
+  .player {
+    min-width: 0;
+    padding: 0.25rem;
+  }
+
+  .player-name,
+  .player input {
+    width: clamp(4.5rem, 23vw, 7rem);
+  }
+
+  .player-symbol {
+    margin-left: 0.25rem;
+  }
+
+  #players button {
+    width: 2.5rem;
+    min-height: 2.75rem;
+  }
+
+  #game-board {
+    gap: 0.5rem;
+    margin: 1rem 0;
+  }
+
+  #game-board ol {
+    gap: 0.5rem;
+  }
+
+  #game-board button {
+    width: clamp(5.25rem, 25vw, 7rem);
+    height: clamp(5.25rem, 25vw, 7rem);
+    font-size: clamp(3.25rem, 16vw, 4.5rem);
+    padding: 0.25rem;
+    touch-action: manipulation;
+  }
+
+  #game-over h2 {
+    font-size: clamp(2.25rem, 12vw, 3.5rem);
+  }
+
+  #game-over p {
+    font-size: 1.25rem;
+  }
+
+  #game-over button {
+    min-height: 3rem;
+  }
+
+  #log {
+    margin: 1rem auto;
+  }
+
+  #game-hints h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #game-container {
+    width: calc(100% - 1rem);
+  }
+
+  #game-board,
+  #game-board ol {
+    gap: 0.35rem;
+  }
+
+  #game-board button {
+    width: 5.25rem;
+    height: 5.25rem;
+  }
+
+  .player-name,
+  .player input {
+    width: 4.25rem;
+  }
+}
+
+@media (max-height: 700px) and (orientation: portrait) {
+  header img {
+    width: 3.5rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  #game-board button {
+    width: clamp(4.5rem, 22vw, 6rem);
+    height: clamp(4.5rem, 22vw, 6rem);
+  }
 }
 
 #game-over {
